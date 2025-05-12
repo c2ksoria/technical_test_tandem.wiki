@@ -1,1 +1,1 @@
-Welcome to the technical_test_tandem wiki!
+Bienvenidos a technical_test_tandem wiki!
