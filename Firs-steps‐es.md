@@ -40,7 +40,7 @@ Deberías ver esta pantalla
 Las partes principales de la pantalla son:
 
 ### Espacio de formulario:
-Es la mitad izquierda de la pantalla está dedicada a la creación del formulario dinámico. Siempre al inicio podrás ver un spinner en lugar del formulario, hasta que la configuración del formulario sea guardado en memoria.
+Es la mitad izquierda de la pantalla está dedicada a la creación del formulario dinámico. Siempre al inicio podrás ver un spinner en lugar del formulario, hasta que la configuración del formulario sea guardado en memoria (con el botón de guardar).
 
 ### Espacio de Edición:
 Es la mitad derecha de la pantalla, en él encontrarás el Editor de JSON con su respectivo input para cargar archivos JSON y el botón de Validar.
@@ -61,6 +61,8 @@ Una vez que el botón de "Guardar" se ha presionado, ya es visible el formulario
 
 Ahora ya puedes testear todas las validaciones: las de cada campo del formulario y las generales; o globales de "todo" el formulario. Ambas deben cumplir con el formato de cada una.
 
-Existe un pequeño panel de mensajes de tipo Alert, que avisan de diferentes situaciones cuando el botón "Enviar" es pulsado. En el caso de que el formulario posea errores, se mostrará en Rojo
+Existe un pequeño panel de mensajes de tipo Alert, que avisan de diferentes situaciones cuando el botón "Enviar" es pulsado. En el caso de que el formulario posea errores, se mostrará en color Rojo y deberás completar o corregir los campos faltantes, según el mensaje. Si todos los campos paan las validaciones individuales y globales, el fondeo del mensaje cambia de color a Verde indicando que todos lo datos han pasado la validaciones.
 
 ![image](https://github.com/user-attachments/assets/1557dd99-005a-490e-a8b9-e4d95d96340d)
+
+
