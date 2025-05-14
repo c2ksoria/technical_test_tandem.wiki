@@ -1,4 +1,4 @@
-# Requerimientos de archivos JSON
+# Estructura JSON de configuración
 
 La creación de formularios dinámicos requiere de ciertos campos específicos para poder ser visualizado correctamente.
 
