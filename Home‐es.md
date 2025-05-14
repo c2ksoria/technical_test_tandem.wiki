@@ -1,4 +1,4 @@
-# Bienvenidos a la Wiki: Generador Dinámico de Formularios
+# Generador Dinámico de Formularios
 
 ¡Hola! Te damos la bienvenida a la documentación oficial de **Generador Dinámico de Formularios**, un proyecto simple y diseñado para mostrar, y también demostrar mis habilidades de desarrollo para proyectos Front-End con tecnologías reactivas. La creación de esta app surge como una prueba técnica para una empresa de desarrollo de software, y busca tener una pequeña app para la creación de formularios complejos y dinámicos en aplicaciones Vue.js.
 
