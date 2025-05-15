@@ -12,10 +12,5 @@ En esta pequeña Wiki encontrarás toda la información necesaria para instalar,
 
 * **Instalación y Ejecución.**
 * **Primero Pasos.**
-
-## Navegación Principal
-
-Para empezar, te recomendamos visitar las siguientes secciones:
-* [[Instalación, ejecución y Primeros Pasos | Firs steps‐es]]
-* [[Requerimientos de archivos JSON | Requirements of JSON files‐es]]
----
+* **Estructura JSON de configuración**
+* **Creando un Formulario Dinámico**
